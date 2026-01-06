@@ -1,0 +1,57 @@
+{
+  "quickPicks": [
+    { "id": 1, "name": "At Peace", "img": "/assets/img6.jpg" },
+    { "id": 2, "name": "Arif Lohar", "img": "/assets/img9.jpg" },
+    { "id": 3, "name": "Karan Aujla", "img": "/assets/img3.jpg" },
+    { "id": 4, "name": "Sidhu Moose Wala", "img": "/assets/img10.jpg" },
+    { "id": 5, "name": "Talwiinder", "img": "/assets/img1.jpg" },
+    { "id": 6, "name": "Diljit Dosanjh", "img": "/assets/img2.jpg" },
+    { "id": 7, "name": "Daily Mix 1", "img": "/assets/img8.jpg" },
+    { "id": 8, "name": "Punjabi 101", "img": "/assets/img4.jpg" }
+  ],
+  "radio": [
+    { "id": 1, "title": "Karan Aujla", "desc": "With Shubh, AP Dhillon, DIVINE and more", "img": "/assets/img3.jpg", "color": "bg-orange-500" },
+    { "id": 2, "title": "Talwiinder", "desc": "With Anuv Jain, Shubh, Afusic and more", "img": "/assets/img2.jpg", "color": "bg-teal-400" },
+    { "id": 3, "title": "Arijit Singh", "desc": "With Sachin-Jigar, Pritam, Atif Aslam...", "img": "/assets/img1.jpg", "color": "bg-yellow-400" },
+    { "id": 4, "title": "Hasan Raheem", "desc": "With Maanu, Afusic, Bayaan and more", "img": "/assets/img4.jpg", "color": "bg-purple-400" },
+    { "id": 5, "title": "Shubh", "desc": "With Karan Aujla, AP Dhillon, Cheema Y...", "img": "/assets/img9.jpg", "color": "bg-pink-500" },
+    { "id": 6, "title": "AP Dhillon", "desc": "With Karan Aujla, Shubh, Gurinder Gill...", "img": "/assets/img8.jpg", "color": "bg-green-500" }
+  ],
+  "albums": [
+    { "id": 1, "title": "Jhol", "desc": "Maanu, Annural Khalid", "img": "/assets/img9.jpg" },
+    { "id": 2, "title": "Pal Pal", "desc": "Afusic, AliSoomroMusic", "img": "/assets/img2.jpg" },
+    { "id": 3, "title": "Pal Pal (with Talwiinder)", "desc": "Afusic, Talwiinder", "img": "/assets/img3.jpg" },
+    { "id": 4, "title": "Afsos", "desc": "Anuv Jain, AP Dhillon", "img": "/assets/img4.jpg" },
+    { "id": 5, "title": "OKAY STFU", "desc": "AP Dhillon", "img": "/assets/img5.jpg" },
+    { "id": 6, "title": "Finding Her", "desc": "Kushagra, Bharath", "img": "/assets/img8.jpg" },
+    { "id": 7, "title": "Winning Speech", "desc": "Karan Aujla", "img": "/assets/img10.jpg" }
+  ],
+  "artists": [
+    { "id": 1, "name": "Arijit Singh", "role": "Artist", "img": "/assets/img1.jpg" },
+    { "id": 2, "name": "Atif Aslam", "role": "Artist", "img": "/assets/img3.jpg" },
+    { "id": 3, "name": "Talwiinder", "role": "Artist", "img": "/assets/img2.jpg" },
+    { "id": 4, "name": "Maanu", "role": "Artist", "img": "/assets/img4.jpg" },
+    { "id": 5, "name": "Hasan Raheem", "role": "Artist", "img": "/assets/img5.jpg" },
+    { "id": 6, "name": "AP Dhillon", "role": "Artist", "img": "/assets/img8.jpg" },
+    { "id": 7, "name": "Sidhu Moose Wala", "role": "Artist", "img": "/assets/img10.jpg" }
+  ],
+  "songs": [
+    { "id": 101, "title": "Test Song 1", "artist": "Uploaded Artist 1", "album": "My Uploads", "dateAdded": "Jan 2026", "duration": "3:00", "img": "/assets/img1.jpg", "src": "/songs/song1.mp3" },
+    { "id": 102, "title": "Test Song 2", "artist": "Uploaded Artist 2", "album": "My Uploads", "dateAdded": "Jan 2026", "duration": "3:00", "img": "/assets/img2.jpg", "src": "/songs/song2.mp3" },
+    { "id": 103, "title": "Test Song 3", "artist": "Uploaded Artist 3", "album": "My Uploads", "dateAdded": "Jan 2026", "duration": "3:00", "img": "/assets/img3.jpg", "src": "/songs/song3.mp3" },
+    { "id": 1, "title": "SPAIN", "artist": "Jassa Dhillon, thiarajxtt", "album": "VIBIN", "dateAdded": "Oct 21, 2023", "duration": "1:44", "img": "/assets/img3.jpg" },
+    { "id": 2, "title": "Blinding Lights", "artist": "The Weeknd", "album": "After Hours", "dateAdded": "Nov 15, 2023", "duration": "3:20", "img": "/assets/img2.jpg" },
+    { "id": 3, "title": "Shape of You", "artist": "Ed Sheeran", "album": "Divide", "dateAdded": "Dec 01, 2023", "duration": "3:53", "img": "/assets/img1.jpg" },
+    { "id": 4, "title": "Levitating", "artist": "Dua Lipa", "album": "Future Nostalgia", "dateAdded": "Jan 10, 2024", "duration": "3:23", "img": "/assets/img4.jpg" },
+    { "id": 5, "title": "SPAIN", "artist": "Jassa Dhillon, thiarajxtt", "album": "VIBIN", "dateAdded": "Oct 21, 2023", "duration": "1:44", "img": "/assets/img3.jpg" },
+    { "id": 6, "title": "Blinding Lights", "artist": "The Weeknd", "album": "After Hours", "dateAdded": "Nov 15, 2023", "duration": "3:20", "img": "/assets/img2.jpg" },
+    { "id": 7, "title": "Shape of You", "artist": "Ed Sheeran", "album": "Divide", "dateAdded": "Dec 01, 2023", "duration": "3:53", "img": "/assets/img1.jpg" },
+    { "id": 8, "title": "Levitating", "artist": "Dua Lipa", "album": "Future Nostalgia", "dateAdded": "Jan 10, 2024", "duration": "3:23", "img": "/assets/img4.jpg" }
+  ],
+  "playlists": [
+    { "id": 1, "name": "My playlist #9", "owner": "Amsubscriptions", "img": "/assets/img5.jpg" },
+    { "id": 2, "name": "My playlist #8", "owner": "Amsubscriptions", "img": "/assets/img7.jpg" },
+    { "id": 3, "name": "My playlist #7", "owner": "Amsubscriptions", "img": "/assets/img6.jpg" },
+    { "id": 4, "name": "My playlist #6", "owner": "Amsubscriptions", "img": "/assets/img8.jpg" }
+  ]
+}
